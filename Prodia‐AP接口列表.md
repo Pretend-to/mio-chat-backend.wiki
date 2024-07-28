@@ -1,56 +1,6 @@
 即在公网开放的本项目画图接口。可以按需添加也可以整个复制到ap的配置目录。
 ```yaml
 APIList:
-  - url: https://api.krumio.com/sd/api/mjDefault
-    remark: '[PixArt][mjDefault]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjCinematic
-    remark: '[PixArt][mjCinematic]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjPhotographic
-    remark: '[PixArt][mjPhotographic]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjAnime
-    remark: '[PixArt][mjAnime]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjManga
-    remark: '[PixArt][mjManga]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjDigital
-    remark: '[PixArt][mjDigital]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjPixel
-    remark: '[PixArt][mjPixel]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjFantasy
-    remark: '[PixArt][mjFantasy]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mjNeonpunk
-    remark: '[PixArt][mjNeonpunk]'
-    account_id: ''
-    account_password: ''
-    token: ''
-  - url: https://api.krumio.com/sd/api/mj3D
-    remark: '[PixArt][mj3D]'
-    account_id: ''
-    account_password: ''
-    token: ''
   - url: https://api.krumio.com/sd/api/3Guofeng3_v34
     remark: '[二次元][3Guofeng3_v34]'
     account_id: ''
